@@ -16,6 +16,9 @@ return new class extends Migration
             $table->id('article_id');
             $table->string('title');
             $table->text('description');
+            $table->integer('year');
+            $table->integer('month');
+
             $table->integer('type_id');
             $table->string('code_section');
             $table->timestamps();

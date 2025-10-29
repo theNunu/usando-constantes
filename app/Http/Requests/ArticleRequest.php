@@ -24,6 +24,21 @@ class ArticleRequest extends FormRequest
         return [
             'title' => 'required|string|max:255',
             'description' => 'required|string',
+
+            'year' => 'required|integer|min:1990',
+            'month' => 'required|integer|between:1,12',
+        ];
+    }
+
+    public function messages(): array
+    {
+        return [
+            // 'title.required' => 'El campo título es obligatorio.',
+            // 'description.required' => 'La descripción es obligatoria.',
+            'year.required' => 'El campo año es obligatorio.',
+            'year.min' => 'El año debe ser mayor o igual a 1990.',
+            'month.required' => 'El campo mes es obligatorio.',
+            'month.between' => 'El mes debe estar entre 1 y 12.',
         ];
     }
 }

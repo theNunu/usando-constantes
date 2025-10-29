@@ -28,6 +28,9 @@ class Article extends Model
     protected $fillable = [
         'title',
         'description',
+        'year',
+        'month',
+
         'type_id',
         'code_section',
     ];

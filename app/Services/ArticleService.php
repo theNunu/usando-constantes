@@ -28,6 +28,7 @@ class ArticleService
 
     public function create(array $data)
     {
+        // dd('llego al servicio');
         // Asignar constantes automáticamente
         $data['type_id'] = self::TYPE_ID;
         $data['code_section'] = self::CODE_SECTION;
